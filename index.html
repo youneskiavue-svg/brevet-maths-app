@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Brevet Maths Coach</title>
+  <meta name="description" content="Application de révision du brevet de mathématiques : chapitres, flashcards, QCM et chat IA local." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" aria-label="Menu principal">
+      <div class="brand">
+        <div class="brand-mark">π</div>
+        <div>
+          <h1>Brevet Maths Coach</h1>
+          <p>Révisions 3e · DNB</p>
+        </div>
+      </div>
+
+      <nav class="main-nav" id="mainNav">
+        <button class="nav-item active" data-view="home">🏠 Accueil</button>
+        <button class="nav-item" data-view="advice">🎯 Conseils brevet</button>
+        <button class="nav-item" data-view="chat">🤖 Chat IA</button>
+      </nav>
+
+      <div class="chapter-menu" id="chapterMenu"></div>
+    </aside>
+
+    <main class="main-content">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">Application de révision</p>
+          <h2 id="pageTitle">Tableau de bord</h2>
+        </div>
+        <div class="streak-card" aria-live="polite">
+          <span class="streak-number" id="globalProgress">0%</span>
+          <span>progression</span>
+        </div>
+      </header>
+
+      <section id="viewContainer" class="view-container"></section>
+    </main>
+  </div>
+
+  <template id="chapterButtonTemplate">
+    <button class="chapter-link"></button>
+  </template>
+
+  <script src="app.js"></script>
+</body>
+</html>
